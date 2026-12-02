@@ -33,9 +33,9 @@ describe('About Component', () => {
 
   test('renders about text content', () => {
     const expectedTexts = [
-      "I'm a passionate Backend Developer",
-      "I specialize in API development",
-      "When I'm not coding"
+      "I'm a Full Stack Developer based in Bengaluru",
+      "I work across React, Angular",
+      "I care about maintainable code"
     ]
 
     expectedTexts.forEach(text => {
@@ -53,7 +53,7 @@ describe('About Component', () => {
     expect(imageContainer).toHaveClass('relative', 'w-72', 'h-72')
 
     // Test for content card
-    const contentCard = screen.getByText(/passionate Backend Developer/i).closest('div')
+    const contentCard = screen.getByText(/Full Stack Developer based in Bengaluru/i).closest('div')
     expect(contentCard).toHaveClass('group', 'bg-secondary/30', 'rounded-xl')
   })
 }) 

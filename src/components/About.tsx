@@ -79,9 +79,9 @@ const About = () => {
                   className="group cursor-default"
                 >
                   <span className="transition-all duration-300 group-hover:text-cyan-400 group-hover:drop-shadow-[0_0_8px_rgba(34,211,238,0.3)]">
-                    I'm a passionate Backend Developer with hands-on experience in building scalable, 
-                    reliable, and efficient server-side applications. My journey into software development began over two years ago, 
-                    and since then, I've been focused on creating impactful backend systems that power real-world products.
+                    I'm a Full Stack Developer based in Bengaluru with 3+ years of experience building scalable
+                    web applications, backend services, automation platforms, and database-driven systems for
+                    enterprise and product teams.
                   </span>
                 </motion.p>
 
@@ -93,9 +93,10 @@ const About = () => {
                   className="group cursor-default"
                 >
                   <span className="transition-all duration-300 group-hover:text-purple-400 group-hover:drop-shadow-[0_0_8px_rgba(168,85,247,0.3)]">
-                    I specialize in API development, data processing automation, and cloud integration, with a strong command of technologies
-                    like Node.js, Python, MongoDB, and Docker. I blend technical precision with a 
-                    problem-solving mindset to deliver clean, maintainable, and high-performing backend solutions.
+                    I work across React, Angular, Node.js, Express.js, TypeScript, Python, and ASP.NET Core, with
+                    PostgreSQL, MySQL, and AWS on the data and cloud side. I've built enterprise resource and
+                    appraisal systems, NetSuite master-data integrations, IoT automation platforms, and
+                    visual programming tools.
                   </span>
                 </motion.p>
 
@@ -107,8 +108,8 @@ const About = () => {
                   className="group cursor-default"
                 >
                   <span className="transition-all duration-300 group-hover:text-pink-400 group-hover:drop-shadow-[0_0_8px_rgba(236,72,153,0.3)]">
-                    When I'm not coding, you'll find me refining my skills, exploring DevOps practices, 
-                    or diving into tech communities to stay inspired and updated.
+                    I care about maintainable code, reliable integrations, and end-to-end delivery, and I use
+                    AI tools like Claude Code, GitHub Copilot, and Cursor to ship faster without cutting corners.
                   </span>
                 </motion.p>
 
@@ -120,11 +121,11 @@ const About = () => {
                   transition={{ duration: 0.5, delay: 0.4 }}
                 >
                   <div className="bg-secondary/50 p-3 rounded-lg transition-all duration-300 hover:bg-secondary/60">
-                    <h4 className="text-lg font-semibold text-textLight mb-1">2+</h4>
+                    <h4 className="text-lg font-semibold text-textLight mb-1">3+</h4>
                     <p className="text-text">Years of Experience</p>
                   </div>
                   <div className="bg-secondary/50 p-3 rounded-lg transition-all duration-300 hover:bg-secondary/60">
-                    <h4 className="text-lg font-semibold text-textLight mb-1">5+</h4>
+                    <h4 className="text-lg font-semibold text-textLight mb-1">7+</h4>
                     <p className="text-text">Projects Completed</p>
                   </div>
                 </motion.div>

@@ -5,10 +5,10 @@ import { IoSchool } from 'react-icons/io5'
 
 const educationData = [
   {
-    title: "Full Stack Java Development",
-    institution: "J-Spider",
+    title: "Java Full Stack Development",
+    institution: "JSPiders",
     location: "Bengaluru",
-    period: "September 2022 - March 2023",
+    period: "August 2022 - March 2023",
     details: "Comprehensive training in Full Stack Java Development",
     icon: FaCode,
     color: "#DC2626"
@@ -18,7 +18,7 @@ const educationData = [
     institution: "PES Institute of Technology and Management",
     location: "Shivamogga, Karnataka",
     period: "August 2018 - July 2022",
-    score: "8.1 CGPA",
+    score: "8.2 CGPA",
     details: "VTU University",
     icon: FaGraduationCap,
     color: "#4F46E5"

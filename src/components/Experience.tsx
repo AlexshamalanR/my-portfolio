@@ -14,29 +14,53 @@ interface ExperienceItem {
 
 const experiences: ExperienceItem[] = [
   {
-    title: "Software Engineer Intern",
-    company: "Kenscio Digital Marketing",
-    period: "April 2023 - June 2023",
+    title: "Software Engineering Intern",
+    company: "Aghreni Technologies Pvt. Ltd.",
+    period: "Apr 2023 - Jun 2023",
     description: [
-      "Assisted in backend development tasks",
-      "Learned and implemented API integrations",
-      "Worked on database operations",
-      "Gained hands-on experience with industry tools"
+      "Assisted with backend development, API integrations, and database operations",
+      "Gained hands-on experience with industry tools and workflows"
     ],
-    technologies: ["JavaScript", "Node.js", "MongoDB", "Git"],
+    technologies: ["JavaScript", "Node.js", "SQL", "Git"],
     isLeft: false
   },
   {
-    title: "Software Engineer",
-    company: "Kenscio Digital Marketing",
-    period: "July 2023 - Present",
+    title: "Software Engineer (Full Time)",
+    company: "Aghreni Technologies Pvt. Ltd.",
+    period: "Apr 2023 - Dec 2025",
     description: [
-      "Building and maintaining backend services",
-      "Developing RESTful APIs and integrating webhooks",
-      "Working with databases and automated data processing",
-      "Collaborating with cross-functional teams"
+      "Designed and built an RFP Management System using React.js, Node.js, Express.js, and SQL",
+      "Developed a multi-layer email validation tool with syntax, disposable-email, domain, and SMTP-level checks",
+      "Built a Python/MySQL/AWS WhatsApp chatbot for salon appointments, enquiries, reminders, and support",
+      "Integrated ELK Stack for logging and analytics; used AWS S3, Lambda, and CloudWatch for storage, serverless jobs, and alerts"
     ],
-    technologies: ["Node.js", "Express", "MongoDB", "Python", "AWS"],
+    technologies: ["React.js", "Node.js", "TypeScript", "Python", "MySQL", "AWS", "ELK Stack"],
+    isLeft: true
+  },
+  {
+    title: "Full Stack Developer (Contract Based)",
+    company: "Evobi Automations",
+    period: "Dec 2025 - May 2026",
+    description: [
+      "Developed UI features using React.js and backend services with Node.js and Express.js",
+      "Designed and managed PostgreSQL databases; supported production deployments and end-to-end releases",
+      "Contributed to Plode and Scratch-inspired visual programming platforms for IoT automation and block-based programming"
+    ],
+    technologies: ["React.js", "Node.js", "Express.js", "PostgreSQL"],
+    isLeft: false
+  },
+  {
+    title: "Software Developer (Client Based)",
+    company: "Kalajitha IT Solutions LLP",
+    period: "Jun 2026 - Dec 2026",
+    description: [
+      "Full-stack enterprise development across Angular UI, ASP.NET Core APIs, and PostgreSQL stored procedures",
+      "Built PostgreSQL stored procedures for resource allocation, rate management, timesheets, project/customer data, and reporting",
+      "Built API flows using a controller–manager–repository structure with validation, error handling, and audit logging",
+      "Developed NetSuite scheduler services for master-data sync of customers, employees, projects, and project tasks",
+      "Worked on role-based menu permissions, Excel template uploads, bulk export jobs, and document download/authentication"
+    ],
+    technologies: ["Angular", "ASP.NET Core", "C#", "PostgreSQL", "PL/pgSQL", "NetSuite"],
     isLeft: true
   }
 ]

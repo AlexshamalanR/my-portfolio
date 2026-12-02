@@ -59,7 +59,7 @@ const SideNav = ({ isOpen, onClose }: SideNavProps) => {
 
         {/* Resume Button */}
         <a
-          href="/resume.pdf"
+          href={`${import.meta.env.BASE_URL}resume.pdf`}
           target="_blank"
           rel="noopener noreferrer"
           className="mt-6 px-4 py-2 rounded-lg bg-accent text-background hover:bg-accent/90 
@@ -79,7 +79,7 @@ const SideNav = ({ isOpen, onClose }: SideNavProps) => {
               <FaEnvelope className="text-xl" />
             </a>
             <a
-              href="https://github.com/alexshamalan936"
+              href="https://github.com/AlexshamalanR"
               target="_blank"
               rel="noopener noreferrer"
               className="text-text hover:text-accent transition-colors"
@@ -88,7 +88,7 @@ const SideNav = ({ isOpen, onClose }: SideNavProps) => {
               <FaGithub className="text-xl" />
             </a>
             <a
-              href="https://linkedin.com/in/yourusername"
+              href="https://www.linkedin.com/in/alex-shamalan-r"
               target="_blank"
               rel="noopener noreferrer"
               className="text-text hover:text-accent transition-colors"

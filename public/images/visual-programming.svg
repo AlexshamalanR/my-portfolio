@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#2e1065"/></linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <circle cx="320" cy="180" r="170" fill="#a855f7" opacity=".08"/>
+  <!-- palette -->
+  <rect x="24" y="30" width="70" height="300" rx="12" fill="#111827" stroke="#334155"/>
+  <g><circle cx="59" cy="62" r="11" fill="#fbbf24"/><circle cx="59" cy="98" r="11" fill="#3b82f6"/><circle cx="59" cy="134" r="11" fill="#a855f7"/><circle cx="59" cy="170" r="11" fill="#22c55e"/><circle cx="59" cy="206" r="11" fill="#f97316"/><circle cx="59" cy="242" r="11" fill="#ec4899"/></g>
+  <!-- blocks workspace -->
+  <g font-size="13" font-weight="700" fill="#fff">
+    <!-- hat -->
+    <path d="M120 70q0-24 40-24t40 24h110a8 8 0 0 1 8 8v26a8 8 0 0 1-8 8H160l-6 6h-14l-6-6h-6a8 8 0 0 1-8-8z" fill="#fbbf24"/>
+    <text x="134" y="98" fill="#422006">when ▶ clicked</text>
+    <!-- forever -->
+    <path d="M120 122a8 8 0 0 1 8-8h6l6 6h14l6-6h170a8 8 0 0 1 8 8v26a8 8 0 0 1-8 8H184l-6 6h-14l-6-6h-14v104h194a8 8 0 0 1 8 8v20a8 8 0 0 1-8 8H128a8 8 0 0 1-8-8z" fill="#f97316"/>
+    <text x="134" y="142">forever</text>
+    <!-- inner blocks -->
+    <path d="M144 164a8 8 0 0 1 8-8h6l6 6h14l6-6h120a8 8 0 0 1 8 8v24a8 8 0 0 1-8 8H184l-6 6h-14l-6-6h-6a8 8 0 0 1-8-8z" fill="#3b82f6"/>
+    <text x="156" y="184">read sensor <tspan fill="#bfdbfe">A0</tspan></text>
+    <path d="M144 204a8 8 0 0 1 8-8h6l6 6h14l6-6h160a8 8 0 0 1 8 8v24a8 8 0 0 1-8 8H184l-6 6h-14l-6-6h-6a8 8 0 0 1-8-8z" fill="#a855f7"/>
+    <text x="156" y="224">if value &gt; <tspan fill="#e9d5ff">50</tspan></text>
+    <path d="M144 244a8 8 0 0 1 8-8h6l6 6h14l6-6h140a8 8 0 0 1 8 8v24a8 8 0 0 1-8 8H184l-6 6h-14l-6-6h-6a8 8 0 0 1-8-8z" fill="#22c55e"/>
+    <text x="156" y="264">LED on <tspan fill="#bbf7d0">pin 13</tspan></text>
+  </g>
+  <!-- arrow -->
+  <path d="M352 180h28m0 0l-10-10m10 10l-10 10" stroke="#22d3ee" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- code panel -->
+  <rect x="392" y="40" width="226" height="280" rx="12" fill="#0b1120" stroke="#334155"/>
+  <rect x="392" y="40" width="226" height="30" rx="12" fill="#1e293b"/><rect x="392" y="58" width="226" height="12" fill="#1e293b"/>
+  <rect x="404" y="47" width="58" height="18" rx="5" fill="#0b1120"/><text x="414" y="60" fill="#22d3ee" font-size="10" font-weight="700">Python</text>
+  <text x="476" y="60" fill="#64748b" font-size="10" font-weight="600">C++</text>
+  <g font-family="Consolas, monospace" font-size="11.5">
+    <text x="406" y="94"><tspan fill="#c084fc">while</tspan><tspan fill="#f472b6"> True</tspan><tspan fill="#e2e8f0">:</tspan></text>
+    <text x="420" y="116"><tspan fill="#e2e8f0">v = </tspan><tspan fill="#60a5fa">read</tspan><tspan fill="#e2e8f0">(</tspan><tspan fill="#fbbf24">"A0"</tspan><tspan fill="#e2e8f0">)</tspan></text>
+    <text x="420" y="138"><tspan fill="#c084fc">if</tspan><tspan fill="#e2e8f0"> v &gt; </tspan><tspan fill="#fb923c">50</tspan><tspan fill="#e2e8f0">:</tspan></text>
+    <text x="434" y="160"><tspan fill="#60a5fa">led</tspan><tspan fill="#e2e8f0">(</tspan><tspan fill="#fb923c">13</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#f472b6">ON</tspan><tspan fill="#e2e8f0">)</tspan></text>
+  </g>
+  <!-- run / preview -->
+  <rect x="406" y="186" width="198" height="1" fill="#334155"/>
+  <text x="406" y="208" fill="#64748b" font-size="10" font-weight="600">LIVE OUTPUT</text>
+  <g font-family="Consolas, monospace" font-size="10.5" fill="#34d399"><text x="406" y="230">› sensor A0 = 63</text><text x="406" y="248">› LED 13 → ON</text></g>
+  <rect x="406" y="276" width="78" height="28" rx="14" fill="#22c55e"/><path d="M424 283v14l11-7z" fill="#fff"/><text x="442" y="294" fill="#fff" font-size="11" font-weight="700">Run</text>
+  <circle cx="590" cy="290" r="7" fill="#22c55e"/><circle cx="590" cy="290" r="13" fill="none" stroke="#22c55e" opacity=".4"/>
+</svg>

@@ -7,9 +7,9 @@ import { HiDownload } from 'react-icons/hi'
 const Hero = () => {
   const [text] = useTypewriter({
     words: [
-      "Backend Developer",
-      "Problem Solver",
-      "Tech Enthusiast"
+      "Full Stack Developer",
+      "React & Angular Developer",
+      "Node.js & ASP.NET Core Engineer"
     ],
     loop: true,
     delaySpeed: 2000,
@@ -89,8 +89,9 @@ const Hero = () => {
               transition={{ delay: 0.4 }}
               className="text-gray-300 text-lg mb-8 max-w-2xl mx-auto lg:mx-0 leading-relaxed"
             >
-              Passionate about building robust backend systems and solving complex problems. 
-              Specialized in Node.js, Python, and cloud technologies with a focus on scalable solutions.
+              Full Stack Developer with 3+ years of experience building scalable web applications,
+              backend services, automation platforms, and database-driven systems. Focused on
+              maintainable code, reliable integrations, and end-to-end delivery.
             </motion.p>
 
             {/* Social Links */}
@@ -103,7 +104,7 @@ const Hero = () => {
               {[
                 { href: "mailto:alexshamalan936@gmail.com", icon: FaEnvelope, color: "from-pink-500 to-rose-500" },
                 { href: "https://github.com/AlexshamalanR", icon: FaGithub, color: "from-purple-500 to-indigo-500" },
-                { href: "https://www.linkedin.com/in/alex-shamalan-r-29205221a", icon: FaLinkedin, color: "from-cyan-500 to-blue-500" }
+                { href: "https://www.linkedin.com/in/alex-shamalan-r", icon: FaLinkedin, color: "from-cyan-500 to-blue-500" }
               ].map((social, index) => (
                 <motion.a
                   key={social.href}
@@ -138,7 +139,7 @@ const Hero = () => {
                 Get in touch
               </motion.a>
               <motion.a
-                href="/resume.pdf"
+                href={`${import.meta.env.BASE_URL}resume.pdf`}
                 target="_blank"
                 rel="noopener noreferrer"
                 whileHover={{ scale: 1.05 }}

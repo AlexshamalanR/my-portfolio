@@ -1,13 +1,15 @@
 import React from 'react'
 import { motion } from 'framer-motion'
 import {
-  SiNodedotjs, SiExpress, SiPython, SiFlask,
-  SiMongodb, SiMysql, SiPostgresql,
-  SiGit, SiDocker, SiAmazon, SiElasticsearch,
-  SiKibana, SiVisualstudiocode, SiGithub, SiLinux,
-  SiUbuntu, SiGnubash
+  SiReact, SiAngular, SiTypescript, SiJavascript, SiHtml5, SiCss3,
+  SiNodedotjs, SiExpress, SiPython, SiDotnet, SiCsharp,
+  SiPostgresql, SiMysql, SiMongodb, SiOpenai,
+  SiAmazonaws, SiAmazons3, SiAwslambda, SiAmazoncloudwatch, SiAmazonec2,
+  SiGooglecloud, SiDocker, SiPm2, SiElasticstack, SiGit, SiGithub
 } from 'react-icons/si'
-import { FaServer, FaDatabase, FaTools, FaChartLine, FaCode } from 'react-icons/fa'
+import {
+  FaServer, FaDatabase, FaTools, FaCode, FaDesktop, FaPlug, FaRobot, FaSync, FaExchangeAlt
+} from 'react-icons/fa'
 
 interface Skill {
   name: string
@@ -17,45 +19,75 @@ interface Skill {
 
 const skillCategories = [
   {
-    title: "🚀 Core Skills (Backend Development)",
+    title: "🎨 Frontend",
+    icon: FaDesktop,
+    skills: [
+      { name: "React.js", icon: SiReact, color: "#61DAFB" },
+      { name: "Angular", icon: SiAngular, color: "#DD0031" },
+      { name: "TypeScript", icon: SiTypescript, color: "#3178C6" },
+      { name: "JavaScript", icon: SiJavascript, color: "#F7DF1E" },
+      { name: "HTML", icon: SiHtml5, color: "#E34F26" },
+      { name: "CSS", icon: SiCss3, color: "#1572B6" }
+    ]
+  },
+  {
+    title: "🚀 Backend",
     icon: FaServer,
     skills: [
       { name: "Node.js", icon: SiNodedotjs, color: "#339933" },
       { name: "Express.js", icon: SiExpress, color: "#ffffff" },
       { name: "Python", icon: SiPython, color: "#3776AB" },
-      { name: "Flask", icon: SiFlask, color: "#000000" },
-      { name: "Bash/Shell", icon: SiGnubash, color: "#4EAA25" },
-      { name: "CRON Jobs", icon: FaCode, color: "#FF6B6B" }
+      { name: "ASP.NET Core", icon: SiDotnet, color: "#512BD4" },
+      { name: "C#", icon: SiCsharp, color: "#9B4F96" }
     ]
   },
   {
     title: "🗃️ Databases",
     icon: FaDatabase,
     skills: [
-      { name: "MongoDB", icon: SiMongodb, color: "#47A248" },
+      { name: "PostgreSQL", icon: SiPostgresql, color: "#336791" },
       { name: "MySQL", icon: SiMysql, color: "#4479A1" },
-      { name: "PostgreSQL", icon: SiPostgresql, color: "#336791" }
+      { name: "MongoDB", icon: SiMongodb, color: "#47A248" },
+      { name: "SQL", icon: FaDatabase, color: "#CC2927" },
+      { name: "PL/pgSQL", icon: SiPostgresql, color: "#336791" },
+      { name: "Stored Procedures", icon: FaCode, color: "#FF6B6B" }
     ]
   },
   {
-    title: "📦 Tools & Platforms",
+    title: "🔗 Integrations",
+    icon: FaPlug,
+    skills: [
+      { name: "NetSuite (Scheduler Sync)", icon: FaSync, color: "#F59E0B" },
+      { name: "REST APIs", icon: FaExchangeAlt, color: "#22D3EE" }
+    ]
+  },
+  {
+    title: "🤖 AI & Agents",
+    icon: FaRobot,
+    skills: [
+      { name: "ChatGPT Plus", icon: SiOpenai, color: "#10A37F" },
+      { name: "Claude Pro", icon: FaRobot, color: "#D97757" },
+      { name: "Claude Code", icon: FaRobot, color: "#D97757" },
+      { name: "GitHub Copilot", icon: SiGithub, color: "#ffffff" },
+      { name: "Cursor", icon: FaCode, color: "#ffffff" },
+      { name: "OpenAI Codex", icon: SiOpenai, color: "#10A37F" }
+    ]
+  },
+  {
+    title: "☁️ Cloud & Tools",
     icon: FaTools,
     skills: [
-      { name: "Git", icon: SiGit, color: "#F05032" },
+      { name: "AWS", icon: SiAmazonaws, color: "#FF9900" },
+      { name: "S3", icon: SiAmazons3, color: "#569A31" },
+      { name: "Lambda", icon: SiAwslambda, color: "#FF9900" },
+      { name: "CloudWatch", icon: SiAmazoncloudwatch, color: "#FF4F8B" },
+      { name: "EC2", icon: SiAmazonec2, color: "#FF9900" },
+      { name: "GCP", icon: SiGooglecloud, color: "#4285F4" },
       { name: "Docker", icon: SiDocker, color: "#2496ED" },
-      { name: "AWS S3", icon: SiAmazon, color: "#FF9900" },
-      { name: "Elasticsearch", icon: SiElasticsearch, color: "#005571" },
-      { name: "Kibana", icon: SiKibana, color: "#005571" }
-    ]
-  },
-  {
-    title: "🛠️ Development Utilities",
-    icon: FaCode,
-    skills: [
-      { name: "VS Code", icon: SiVisualstudiocode, color: "#007ACC" },
-      { name: "GitHub", icon: SiGithub, color: "#ffffff" },
-      { name: "Linux", icon: SiLinux, color: "#FCC624" },
-      { name: "Ubuntu", icon: SiUbuntu, color: "#E95420" }
+      { name: "PM2", icon: SiPm2, color: "#8B5CF6" },
+      { name: "ELK Stack", icon: SiElasticstack, color: "#00BFB3" },
+      { name: "Git", icon: SiGit, color: "#F05032" },
+      { name: "GitHub", icon: SiGithub, color: "#ffffff" }
     ]
   }
 ]

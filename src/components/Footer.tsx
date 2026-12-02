@@ -13,7 +13,7 @@ const Footer = () => {
         <p className="text-text">
           Built with <span className="text-accent">❤️</span> by{' '}
           <a 
-            href="https://github.com/yourusername"
+            href="https://github.com/AlexshamalanR"
             target="_blank"
             rel="noopener noreferrer"
             className="text-accent hover:underline"

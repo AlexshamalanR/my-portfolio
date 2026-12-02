@@ -59,3 +59,12 @@ body {
     overflow: hidden;
   }
 }
+
+/* Gentle nudge to hint that a carousel scrolls right */
+@keyframes nudge-right {
+  0%, 100% { transform: translate(0, -50%); }
+  50% { transform: translate(6px, -50%); }
+}
+.nudge-right {
+  animation: nudge-right 1.4s ease-in-out infinite;
+}

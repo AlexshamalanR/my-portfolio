@@ -67,7 +67,7 @@ const MobileMenu = ({ isOpen, onClose }: MobileMenuProps) => {
                 className="mt-8"
               >
                 <a
-                  href="/resume.pdf"
+                  href={`${import.meta.env.BASE_URL}resume.pdf`}
                   className="block text-center px-4 py-2 border border-accent text-accent hover:bg-accent/10 rounded"
                   download
                 >

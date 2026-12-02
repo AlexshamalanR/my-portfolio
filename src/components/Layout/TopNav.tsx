@@ -89,7 +89,7 @@ const TopNav = ({ onMenuClick }: TopNavProps) => {
 
             {/* Resume Button */}
             <motion.a
-              href="/resume.pdf"
+              href={`${import.meta.env.BASE_URL}resume.pdf`}
               target="_blank"
               rel="noopener noreferrer"
               whileHover={{ scale: 1.05 }}

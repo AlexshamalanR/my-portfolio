@@ -1,6 +1,6 @@
 import React, { useRef, useState } from 'react'
 import { motion } from 'framer-motion'
-import { FaEnvelope, FaGithub, FaLinkedin, FaTwitter } from 'react-icons/fa'
+import { FaEnvelope, FaGithub, FaLinkedin } from 'react-icons/fa'
 import { HiArrowRight } from 'react-icons/hi'
 import emailjs from '@emailjs/browser'
 
@@ -156,9 +156,8 @@ const Contact = () => {
                 <p className="text-textLight mb-4">Social Media</p>
                 <div className="flex gap-4">
                   {[
-                    { icon: FaGithub, link: 'https://github.com/alexshamalan936' },
-                    { icon: FaLinkedin, link: 'https://linkedin.com/in/yourusername' },
-                    { icon: FaTwitter, link: 'https://twitter.com/yourusername' }
+                    { icon: FaGithub, link: 'https://github.com/AlexshamalanR' },
+                    { icon: FaLinkedin, link: 'https://www.linkedin.com/in/alex-shamalan-r' }
                   ].map((social, index) => (
                     <motion.a
                       key={social.link}

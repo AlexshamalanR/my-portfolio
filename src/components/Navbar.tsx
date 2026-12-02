@@ -59,7 +59,7 @@ const Navbar = () => {
                 </motion.a>
               ))}
               <motion.a
-                href="/resume.pdf"
+                href={`${import.meta.env.BASE_URL}resume.pdf`}
                 className="px-4 py-2 border border-accent text-accent hover:bg-accent/10 rounded flex items-center gap-2"
                 whileHover={{ scale: 1.05 }}
                 download
