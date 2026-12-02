@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#172554"/></linearGradient>
+    <linearGradient id="up" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <circle cx="590" cy="320" r="130" fill="#22d3ee" opacity=".10"/>
+  <circle cx="40" cy="30" r="100" fill="#ec4899" opacity=".10"/>
+  <!-- table card -->
+  <rect x="36" y="40" width="370" height="280" rx="14" fill="#111827" stroke="#334155"/>
+  <text x="56" y="70" fill="#e2e8f0" font-size="14" font-weight="700">Salary Appraisal</text>
+  <rect x="300" y="56" width="88" height="22" rx="11" fill="#14532d"/><rect x="310" y="62" width="10" height="10" rx="2" fill="#22c55e"/><text x="326" y="71" fill="#86efac" font-size="10" font-weight="600">Excel Upload</text>
+  <rect x="52" y="88" width="338" height="26" rx="6" fill="#1e293b"/>
+  <g fill="#94a3b8" font-size="10" font-weight="600"><text x="62" y="105">Employee</text><text x="168" y="105">Current</text><text x="240" y="105">Revised</text><text x="316" y="105">Diff</text></g>
+  <g font-size="11">
+    <g transform="translate(0 0)"><circle cx="70" cy="134" r="8" fill="#22d3ee"/><rect x="84" y="130" width="60" height="7" rx="3" fill="#475569"/><text x="168" y="138" fill="#cbd5e1">₹ 8.4L</text><text x="240" y="138" fill="#cbd5e1">₹ 9.6L</text><text x="316" y="138" fill="#34d399" font-weight="700">+14%</text></g>
+    <g transform="translate(0 34)"><circle cx="70" cy="134" r="8" fill="#a855f7"/><rect x="84" y="130" width="52" height="7" rx="3" fill="#475569"/><text x="168" y="138" fill="#cbd5e1">₹ 6.2L</text><text x="240" y="138" fill="#cbd5e1">₹ 6.9L</text><text x="316" y="138" fill="#34d399" font-weight="700">+11%</text></g>
+    <g transform="translate(0 68)"><circle cx="70" cy="134" r="8" fill="#ec4899"/><rect x="84" y="130" width="64" height="7" rx="3" fill="#475569"/><text x="168" y="138" fill="#cbd5e1">₹ 12.0L</text><text x="240" y="138" fill="#cbd5e1">₹ 13.5L</text><text x="316" y="138" fill="#34d399" font-weight="700">+12%</text></g>
+    <g transform="translate(0 102)"><circle cx="70" cy="134" r="8" fill="#fbbf24"/><rect x="84" y="130" width="48" height="7" rx="3" fill="#475569"/><text x="168" y="138" fill="#cbd5e1">₹ 5.1L</text><text x="240" y="138" fill="#cbd5e1">₹ 5.8L</text><text x="316" y="138" fill="#34d399" font-weight="700">+13%</text></g>
+  </g>
+  <g stroke="#1e293b"><line x1="52" y1="150" x2="390" y2="150"/><line x1="52" y1="184" x2="390" y2="184"/><line x1="52" y1="218" x2="390" y2="218"/></g>
+  <!-- export bar -->
+  <rect x="52" y="270" width="338" height="34" rx="8" fill="#1e293b"/>
+  <text x="64" y="291" fill="#94a3b8" font-size="10">Bulk export</text>
+  <rect x="130" y="283" width="190" height="8" rx="4" fill="#334155"/><rect x="130" y="283" width="140" height="8" rx="4" fill="#22d3ee"/>
+  <text x="330" y="291" fill="#22d3ee" font-size="10" font-weight="700">74%</text>
+  <!-- letter doc -->
+  <g transform="translate(436 54)">
+    <rect width="150" height="190" rx="10" fill="#f8fafc"/>
+    <rect x="16" y="18" width="60" height="9" rx="4" fill="#6366f1"/>
+    <g fill="#cbd5e1"><rect x="16" y="40" width="118" height="6" rx="3"/><rect x="16" y="54" width="100" height="6" rx="3"/><rect x="16" y="68" width="112" height="6" rx="3"/><rect x="16" y="82" width="90" height="6" rx="3"/></g>
+    <rect x="16" y="100" width="118" height="34" rx="6" fill="#e0e7ff"/>
+    <text x="24" y="122" fill="#4338ca" font-size="12" font-weight="700">Revised: +14%</text>
+    <g fill="#cbd5e1"><rect x="16" y="146" width="108" height="6" rx="3"/><rect x="16" y="160" width="80" height="6" rx="3"/></g>
+    <path d="M100 172q8-10 14 0t14 0" stroke="#6366f1" stroke-width="2" fill="none"/>
+  </g>
+  <!-- growth bars -->
+  <g transform="translate(446 262)">
+    <rect x="0" y="30" width="22" height="26" rx="4" fill="url(#up)" opacity=".6"/>
+    <rect x="32" y="16" width="22" height="40" rx="4" fill="url(#up)" opacity=".8"/>
+    <rect x="64" y="0" width="22" height="56" rx="4" fill="url(#up)"/>
+    <path d="M96 40l30-34m0 0h-14m14 0v14" stroke="#34d399" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
